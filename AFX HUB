@@ -1,0 +1,45 @@
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+
+local Window = Rayfield:CreateWindow({
+   Name = "AFX HUBZ",
+   Icon = 0,
+   LoadingTitle = "AFX PAID SCRIPT",
+   LoadingSubtitle = "by SungxTine",
+   ShowText = "Rayfield",
+   Theme = "Default", 
+   ToggleUIKeybind = "K", 
+   DisableRayfieldPrompts = false,
+   DisableBuildWarnings = false,
+   ConfigurationSaving = {
+      Enabled = true,
+      FolderName = nil,
+      FileName = "Big Hub"
+   },
+   KeySystem = true,
+   KeySettings = {
+      Title = "AFX HUB",
+      Subtitle = "Key System",
+      Note = "Buy A Key in AFX Clan",
+      FileName = "Key",
+      SaveKey = false,
+      GrabKeyFromSite = false,
+      Key = {"0"}
+   }
+})
+local Tab = Window:CreateTab("Home", 4483362458)
+local Tab2 = Window:CreateTab("Rock", 4483362458)
+local Button = Tab:CreateButton({
+   Name = "Anti AFK",
+   Callback = function()
+   loadstring(game:HttpGet("https://raw.githubusercontent.com/hassanxzayn-lua/Anti-afk/main/antiafkbyhassanxzyn"))();
+   end
+})
+local Toggle = Tab2:CreateToggle({
+   Name = "Anient Rock",
+   CurrentValue = false,
+   Flag = "Toggle1", -- A flag is the identifier for the configuration file, make sure every element has a different flag if you're using configuration saving to ensure no overlaps
+   Callback = function(Value)
+   -- The function that takes place when the toggle is pressed
+   -- The variable (Value) is a boolean on whether the toggle is true or false
+   end,
+})
